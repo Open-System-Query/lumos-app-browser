@@ -1,0 +1,20 @@
+{
+  "id": "browser",
+  "name": "Browser",
+  "version": "1.0.0",
+  "category": "Internet",
+  "brandHex": "#1A6B8A",
+  "permissions": [
+    "HardwareNetwork"
+  ],
+  "services": [
+    "ILumosWebViewService",
+    "ILumosGpuService",
+    "ILumosNetworkService",
+    "ILumosStorageService",
+    "ILumosDisplayService",
+    "ILumosSystemService"
+  ],
+  "sdk": "OpenSystemQuery.LUMOS.Sdk >= 1.0.0",
+  "registrar": "LUMOS.App.Browser.AppModule"
+}
